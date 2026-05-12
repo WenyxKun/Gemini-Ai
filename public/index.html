@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini AI Chatbot</title>
+    <!-- Menghubungkan file CSS eksternal di folder public -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="chat-container">
+        <header>
+            <div class="header-content">
+                <h1>Gemini AI Assistant</h1>
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">🌙</button>
+            </div>
+        </header>
+        
+        <div id="chat-box"></div>
+        
+        <form id="chat-form">
+            <input type="text" id="user-input" placeholder="Ketik pesan di sini..." required autocomplete="off">
+            <button type="submit" id="send-btn">Kirim</button>
+        </form>
+    </div>
+
+    <!-- Script dipanggil dari root folder public -->
+    <script src="script.js" defer></script>
+</body>
+</html>
